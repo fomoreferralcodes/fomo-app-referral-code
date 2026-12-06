@@ -7,7 +7,7 @@
 [![Referral code THESES](https://img.shields.io/badge/Referral%20code-THESES-16a34a?style=for-the-badge)](https://fomo.family/r/theses)
 [![Invite link](https://img.shields.io/badge/Invite%20link-fomo.family%2Fr%2Ftheses-0f766e?style=for-the-badge)](https://fomo.family/r/theses)
 [![Fee with THESES](https://img.shields.io/badge/Fee-0.50%25%20%E2%86%92%200.45%25-111827?style=for-the-badge)](https://fomo.family/r/theses)
-[![Updated](https://img.shields.io/badge/Updated-5%20Dec%202026-2563eb?style=for-the-badge)](https://fomo.family/r/theses)
+[![Updated](https://img.shields.io/badge/Updated-6%20Dec%202026-2563eb?style=for-the-badge)](https://fomo.family/r/theses)
 
 [![iPhone](https://img.shields.io/badge/iPhone-iOS%2016.4%2B-black?style=flat-square&logo=apple&logoColor=white)](https://fomo.family/r/theses)
 [![Android](https://img.shields.io/badge/Android-9%2B-3ddc84?style=flat-square&logo=android&logoColor=white)](https://fomo.family/r/theses)
@@ -31,7 +31,7 @@
 | Platforms | iPhone, iPad, Apple-silicon Mac, Android, web |
 | Sign-in | Apple or Google |
 | Price | Free |
-| Checked | Active as of 5 December 2026 |
+| Checked | Active as of 6 December 2026 |
 
 ## Where to type the code
 
@@ -86,6 +86,9 @@ A buy and a later sell are two trades, so you save on both.
 
 ## Read more about Fomo referral code THESES
 
+- [Fomo Referral Code THESES (December 2026): Where to Enter It](https://fomoreferralcodes.github.io/fomo-referral-code-2026/) (GitHub Pages)
+- [Fomo Discount Code December 2026: THESES, 10% Off Fees](https://fomoreferralcodes.github.io/fomo-discount-code/) (GitHub Pages)
+- [Fomo referral code THESES, answered](https://www.perplexity.ai/session/1ca6e5c1-75e8-4672-8846-3a2cfde4d819) (Perplexity answer)
 - [Fomo Referral Code THESES: Where to Enter It (December 2026)](https://gamma.app/docs/Fomo-Referral-Code-THESES-Where-to-Enter-It-December-2026-1pfk2s68oh6po7x) (Gamma)
 - [Fomo App Referral Code: fees and savings by trader](https://gamma.app/docs/Fomo-App-Referral-Code-9m0ty7zob7ywo46) (Gamma)
 - [Fomo Referral Code THESES (December 2026): 10% Off Trading Fees](https://huggingface.co/datasets/Fomoreferralcodes/fomo-referral-code-2026) (Hugging Face)
